@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Lighthouse Keeper</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <h1>The Last Lighthouse Keeper</h1>
+  <div class="storm" id="storm" aria-live="polite">
+    <span id="storm-text">The sea is going grey.</span>
+    <span id="storm-dots" class="storm-dots"></span>
+  </div>
+</header>
+<main class="stage">
+  <div class="canvas-wrap">
+    <canvas id="scene" width="1280" height="800"></canvas>
+    <div id="hover-label" class="hover-label" hidden></div>
+    <div id="win" class="win" hidden>
+      <p id="win-text"></p>
+      <button type="button" id="play-again">Play again</button>
+    </div>
+  </div>
+  <section id="dialogue" class="dialogue" aria-live="polite">
+    <div class="speaker-line"><span class="speaker">Keeper</span><span class="line"></span></div>
+    <div class="choices"></div>
+  </section>
+  <section class="inventory-row" aria-label="Inventory">
+    <span class="inventory-title">Carried</span>
+    <div id="inventory" class="inventory"></div>
+  </section>
+  <p class="hint">Click a thing to walk to it and use it. Keys 1 to 5 pick a spot, Escape puts an item away. Sound starts on your first click.</p>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
